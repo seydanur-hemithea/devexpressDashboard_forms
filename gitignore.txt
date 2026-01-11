@@ -1,0 +1,27 @@
+﻿# Build klasörleri
+bin/
+obj/
+
+# Visual Studio ayarları
+.vs/
+*.user
+*.suo
+
+# Paketler (NuGet restore ile tekrar gelir)
+packages/
+
+# Log ve temp dosyaları
+*.log
+*.tmp
+
+# Publish çıktıları
+*.exe
+*.dll
+*.pdb
+
+# Backup ve geçici dosyalar
+*.bak
+*.swp
+
+# Config dosyaları (gizli connection string varsa hariç tut)
+appsettings.json
